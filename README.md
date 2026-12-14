@@ -1,2 +1,11 @@
-# Online-Shopping-Application
-Online Shopping Application Project
+# Online Shopping Application
+
+## Project Objective
+To develop an online shopping platform where users can browse products, register and purchase products online.
+
+## Major Features
+1. User Registration and Login
+2. Product Listing and Search
+3. Shopping Cart Management
+4. Secure Payment Gateway
+5. Order Tracking and Customer Support
